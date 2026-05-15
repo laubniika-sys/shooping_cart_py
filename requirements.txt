@@ -1,0 +1,7 @@
+
+---
+
+`requirements.txt`
+
+```text id="z9c2le"
+# No external libraries required
